@@ -13,8 +13,12 @@
        le due diverse inclinazioni del contenitore.
 ![](https://raw.githubusercontent.com/giorgialicari/labmod17_ex1/master/img/tutorial/3.PNG)
 
-## Modellazione corpo superiore
+## Modellazione corpo superiore 
 4°step: Scalatura rispetto a piano xy del bordo superiore per ricreare la prima rientranza. 
         Estrusione rispetto all'asse y. (stesso procedimento per due volte).
         Scalatura del bordo di modo da ricondursi ad un cono tagliato rovesciato.
         Creazione del piano superiore con comando "cap".
+5°step: accostamento di un cerchio inclinato al cono inclinato. 
+        Estrusione su piani diversi.
+        Sezione del cilindro con un piano di taglio per ricreare il buco del beccuccio a forma di ellisse.
+        Unione degli oggetti disegnati tramite il comando "attach"
