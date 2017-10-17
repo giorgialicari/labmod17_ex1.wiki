@@ -1,5 +1,20 @@
-Modellazione di un contenitore per il sapone
+# Modellazione di un contenitore per il sapone
+
 ## Modellazione corpo inferiore
-1° step: ho inserito l'immagine dell'oggetto
-![](https://raw.githubusercontent.com/giorgialicari/labmod17_ex1/master/img/tutorial/1.PNG))
-2
+
+1°step: inserimento immagine dell'oggetto
+![](https://raw.githubusercontent.com/giorgialicari/labmod17_ex1/master/img/tutorial/1.PNG)
+
+2°step: Inizio modellazione partendo dal cono, figura più facilmente assimilabile al corpo dell'oggetto.
+        Estrusione del bordo inferiore e conseguente scalatura per ricreare la base curva e rientrante.
+![](https://raw.githubusercontent.com/giorgialicari/labmod17_ex1/master/img/tutorial/2.PNG)
+
+3°step:Spostamento verso sinistra rispetto ad asse x e scalatura graduale dei loop inseriti di volta in volta per ricreare
+       le due diverse inclinazioni del contenitore.
+![](https://raw.githubusercontent.com/giorgialicari/labmod17_ex1/master/img/tutorial/3.PNG)
+
+## Modellazione corpo superiore
+4°step: Scalatura rispetto a piano xy del bordo superiore per ricreare la prima rientranza. 
+        Estrusione rispetto all'asse y. (stesso procedimento per due volte).
+        Scalatura del bordo di modo da ricondursi ad un cono tagliato rovesciato.
+        Creazione del piano superiore con comando "cap".
