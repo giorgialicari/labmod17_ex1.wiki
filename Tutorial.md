@@ -18,7 +18,9 @@
         Estrusione rispetto all'asse y. (stesso procedimento per due volte).
         Scalatura del bordo di modo da ricondursi ad un cono tagliato rovesciato.
         Creazione del piano superiore con comando "cap".
+![](https://raw.githubusercontent.com/giorgialicari/labmod17_ex1/master/img/tutorial/4.PNG)
 5°step: accostamento di un cerchio inclinato al cono inclinato. 
         Estrusione su piani diversi.
         Sezione del cilindro con un piano di taglio per ricreare il buco del beccuccio a forma di ellisse.
-        Unione degli oggetti disegnati tramite il comando "attach"
+        Unione degli oggetti disegnati tramite il comando "attach".
+https://raw.githubusercontent.com/giorgialicari/labmod17_ex1/master/img/tutorial/5.PNG
