@@ -23,4 +23,4 @@
         Estrusione su piani diversi.
         Sezione del cilindro con un piano di taglio per ricreare il buco del beccuccio a forma di ellisse.
         Unione degli oggetti disegnati tramite il comando "attach".
-https://raw.githubusercontent.com/giorgialicari/labmod17_ex1/master/img/tutorial/5.PNG
+![](https://raw.githubusercontent.com/giorgialicari/labmod17_ex1/master/img/tutorial/5.PNG)
