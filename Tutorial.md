@@ -19,6 +19,7 @@
 4°step: Creazione cilindro di base. Scalatura rispetto a piano xy del bordo superiore per ricreare la prima rientranza. 
         Estrusione rispetto all'asse y. (stesso procedimento per due volte).
         Scalatura del bordo rispetto ai 3 assi di modo da ricondursi ad un cono tagliato rovesciato.
+Aggiunta di loop in corrispondenza dei lati di modo da accentuarne la spigolosità.
         Creazione del piano superiore con comando "cap".
 ![](https://raw.githubusercontent.com/giorgialicari/labmod17_ex1/master/img/tutorial/4.PNG)
 
