@@ -7,6 +7,8 @@
 
 2°step: Inizio modellazione partendo dal cono, figura più facilmente assimilabile al corpo dell'oggetto.
         Estrusione del bordo inferiore e conseguente scalatura per ricreare la base curva e rientrante.
+        Creazione piano di chiusura con comando "cap".
+
 ![](https://raw.githubusercontent.com/giorgialicari/labmod17_ex1/master/img/tutorial/2.PNG)
 
 3°step:Spostamento verso sinistra rispetto ad asse x e scalatura graduale dei loop inseriti di volta in volta per ricreare
@@ -14,9 +16,9 @@
 ![](https://raw.githubusercontent.com/giorgialicari/labmod17_ex1/master/img/tutorial/3.PNG)
 
 ## Modellazione corpo superiore 
-4°step: Scalatura rispetto a piano xy del bordo superiore per ricreare la prima rientranza. 
+4°step: Creazione cilindro di base. Scalatura rispetto a piano xy del bordo superiore per ricreare la prima rientranza. 
         Estrusione rispetto all'asse y. (stesso procedimento per due volte).
-        Scalatura del bordo di modo da ricondursi ad un cono tagliato rovesciato.
+        Scalatura del bordo rispetto ai 3 assi di modo da ricondursi ad un cono tagliato rovesciato.
         Creazione del piano superiore con comando "cap".
 ![](https://raw.githubusercontent.com/giorgialicari/labmod17_ex1/master/img/tutorial/4.PNG)
 5°step: accostamento di un cerchio inclinato al cono inclinato. 
