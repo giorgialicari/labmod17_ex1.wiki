@@ -8,7 +8,9 @@
  * extrude
  * attach
  * edit poly modifier
-**## 1°step: inserimento immagine**
+
+
+#  **1°step: inserimento immagine**
 Creare un piano avente come **height** e **weith** le dimensioni relative all'immagine, in seguito importare l'immagine desiderata che favorisce la modellazione 
 ![](https://raw.githubusercontent.com/giorgialicari/labmod17_ex1/master/img/tutorial/1.PNG)
 
