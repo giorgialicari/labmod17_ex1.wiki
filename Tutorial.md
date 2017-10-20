@@ -1,6 +1,7 @@
 # Modellazione di un contenitore per il sapone
 ## Hotkeys essenziali
  *  F: vista front
+* Alt+X: trasparenza
  *  W: move
  * R: scale
  * X: cerca comando
@@ -12,16 +13,23 @@
 
 
 # **1°step: inserimento immagine**
-Creare un piano avente come **height** e **weith** le dimensioni relative all'immagine, in seguito importare l'immagine desiderata che favorisce la modellazione 
+Creare un piano avente come **height** e **weith** le dimensioni relative all'immagine, in seguito importare l'immagine desiderata che favorisce la modellazione
+ 
 ![](https://raw.githubusercontent.com/giorgialicari/labmod17_ex1/master/img/tutorial/1.PNG)
 
 # **2°step: Inizio modellazione**
-Partendo da un cono con dimensioni orientative in base all'immagine guida, inserire da _parameters_ pochi _rings_ e _loops_ di partenza.  **estrudere** il _bordo_ inferiore, in seguito  **scalare** per ricreare la base curva e rientrante. Dopo aver selezionato il bordo inferiore, digitare il comando **cap** tramite il ricerca comando **X** per creare una _faccia_ di chiusura per la base.
+Partendo da un cono con dimensioni orientative in base all'immagine guida, inserire da _parameters_ pochi _rings_ e _loops_ di partenza. Digitare il comando **Alt+X** per conferire trasparenza all'oggetto di modo da lavorare meglio.
+Nella _modifier list_, ricercare l'opzione **editable poly** per incominciare la modellazione.
+Tramite il comando **move (W)** estrudere il _bordo_ inferiore lungo _l'asse x _, in seguito  ****scalare** (R)** lungo il _piano xy_ per ricreare la base curva e rientrante. Dopo aver selezionato il _bordo inferiore_, digitare il comando **cap** tramite il ricerca comando **X** per creare una _faccia_ di chiusura per la base.
 
 ![](https://raw.githubusercontent.com/giorgialicari/labmod17_ex1/master/img/tutorial/2.PNG)
 
-3°step:Spostamento verso sinistra rispetto ad asse x e scalatura graduale dei loop inseriti di volta in volta per ricreare
-       le due diverse inclinazioni del contenitore.
+# **3°step: Inclinazione dell'oggetto**
+Partendo dal basso, selezionare un singolo loop (**shift+doppio clic** su un singolo segmento) e spostare con comando _move_ attivo verso sinistra rispetto ad _asse x_. **Scalare** gradualmente i singolo loop per ricreare
+       le due diverse inclinazioni del contenitore sui due lati.
+ `consiglio: inserire di volta in volta i loop a seconda della necessità`
+
+
 ![](https://raw.githubusercontent.com/giorgialicari/labmod17_ex1/master/img/tutorial/3.PNG)
 
 ## Modellazione corpo superiore 
