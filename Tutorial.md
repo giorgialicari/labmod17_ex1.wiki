@@ -1,15 +1,13 @@
 # Modellazione di un contenitore per il sapone
-## Hotkeys usati
-T: vista top
-F: vista front
-L: vista left
-W: move
-R: scale
-X: cerca comando
-F: vista front
-extrude
-attach
-edit poly modifier
+## Hotkeys essenziali
+ *  F: vista front
+ *  W: move
+ * R: scale
+ * X: cerca comando
+ * F: vista front
+ * extrude
+ * attach
+ * edit poly modifier
 ## Modellazione corpo inferiore
 
 1°step: inserimento immagine dell'oggetto in un piano avente come **height** e **weith** le dimensioni relative all'immagine importata
