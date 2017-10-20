@@ -44,6 +44,6 @@ Aggiungere loop **(shift+X)** in corrispondenza dei lati di modo da accentuarne 
  ![](https://raw.githubusercontent.com/giorgialicari/labmod17_ex1/master/img/tutorial/4.PNG)
 
 ## 5° step: Modellazione beccuccio
-**Creare** un _cerchio_ accostabile ai due _loop_ presenti sul cono inclinato, creati orientativamente guardando l'altezza effettiva del beccuccio stesso sull'immagine. _Inclinare_ il cerchio tramite il comando **ruota** rispetto al _piano yz_. **Estrudere **il cerchio seguendo l'immagine, quindi **ruotare** rispetto al _piano xy_. **Sezionare** il _cilindro_ formatosi con un piano di taglio (**comandi slice plane e slice**) per ricreare il buco del beccuccio a forma di ellisse._Accostare_ gli oggetti e _unirli_ tramite il comando **attach**.
+**Creare** un _cerchio_ accostabile ai due _loop_ presenti sul cono inclinato, creati orientativamente guardando l'altezza effettiva del beccuccio stesso sull'immagine. _Inclinare_ il cerchio tramite il comando **ruota** rispetto al _piano yz_. **Estrudere** il cerchio seguendo l'immagine, quindi **ruotare** rispetto al _piano xy_. **Sezionare** il _cilindro_ formatosi con un piano di taglio (**comandi slice plane e slice**) per ricreare il buco del beccuccio a forma di ellisse._Accostare_ gli oggetti con comando **move** e _unirli_ tramite il comando **attach**.
 
 ![](https://raw.githubusercontent.com/giorgialicari/labmod17_ex1/master/img/tutorial/5.PNG)
