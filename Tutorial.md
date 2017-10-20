@@ -16,7 +16,7 @@ Creare un piano avente come **height** e **weith** le dimensioni relative all'im
 ![](https://raw.githubusercontent.com/giorgialicari/labmod17_ex1/master/img/tutorial/1.PNG)
 
 # **2°step: Inizio modellazione**
-Partendo da un cono con dimensioni orientative in base all'immagine guida,  **estrudere** il bordo inferiore, in seguito  **scalare** per ricreare la base curva e rientrante. Dopo aver selezionato il bordo inferiore, digitare il comando **cap** tramite il ricerca comando **X** per creare una faccia di chiusura per la base.
+Partendo da un cono con dimensioni orientative in base all'immagine guida, inserire da _parameters_ pochi _rings_ e _loops_ di partenza.  **estrudere** il _bordo_ inferiore, in seguito  **scalare** per ricreare la base curva e rientrante. Dopo aver selezionato il bordo inferiore, digitare il comando **cap** tramite il ricerca comando **X** per creare una _faccia_ di chiusura per la base.
 
 ![](https://raw.githubusercontent.com/giorgialicari/labmod17_ex1/master/img/tutorial/2.PNG)
 
