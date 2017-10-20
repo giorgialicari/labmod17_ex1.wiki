@@ -36,18 +36,15 @@ Partendo dal basso, selezionare un singolo loop (**shift+doppio clic** su un sin
 ![](https://raw.githubusercontent.com/giorgialicari/labmod17_ex1/master/img/tutorial/3.PNG)
 
 # 4°step: Modellazione corpo superiore
-Creare un cilindro di base, _Scalare_ rispetto a _piano xy_ del _bordo superiore _per ricreare la prima rientranza. 
-     _Estrudere__,poi, rispetto all'asse y. (stesso procedimento per due volte).
-        _Scalare_ del bordo rispetto ai _3 assi_ di modo da ricondursi ad un cono tagliato rovesciato.
+**Creare** un _cilindro_ di base, **Scalare** rispetto a _piano xy_ del _bordo superiore _per ricreare la prima rientranza. 
+    ** Estrudere**,poi, rispetto all'_asse y_. (stesso procedimento per due volte).
+    **Scalare** del bordo rispetto ai _3 assi x,y,z_ di modo da ricondursi ad un cono tagliato rovesciato.
 Aggiungere loop **(shift+X)** in corrispondenza dei lati di modo da accentuarne la _spigolosità_.
-      Creare il piano superiore con comando "cap".
+      Digitare comando **cap** per creare il piano superiore
 
-![](https://raw.githubusercontent.com/giorgialicari/labmod17_ex1/master/img/tutorial/4.PNG)
+ ![](https://raw.githubusercontent.com/giorgialicari/labmod17_ex1/master/img/tutorial/4.PNG)
 
 ## Modellazione beccuccio
-: creare un cerchio accostabile ai due loop presenti sul cono inclinato, creati orientativamente guardando l'altezza effettiva del beccuccio stesso sull'immagine. _Inclinare_ il cerchio tramite il comando** ruota ** rispetto al _piano yz_.
-     _   Estrudere_ il cerchio seguendo l'immagine, quindi _inclinare_ rispetto al _piano xy_.
-     _   Sezionare _il cilindro formatosi con un piano di taglio (**comandi slice plane e slice**) per ricreare il buco del beccuccio a forma di ellisse.
-        _Accostare_ gli oggetti e _unire_ gli oggetti disegnati tramite il comando "attach".
+** Creare** un _cerchio_ accostabile ai due _loop_ presenti sul cono inclinato, creati orientativamente guardando l'altezza effettiva del beccuccio stesso sull'immagine. _Inclinare_ il cerchio tramite il comando** ruota ** rispetto al _piano yz_. **Estrudere **il cerchio seguendo l'immagine, quindi **ruotare** rispetto al _piano xy_. **Sezionare** il _cilindro_ formatosi con un piano di taglio (**comandi slice plane e slice**) per ricreare il buco del beccuccio a forma di ellisse._Accostare_ gli oggetti e _unirli_ tramite il comando **attach**.
 
 ![](https://raw.githubusercontent.com/giorgialicari/labmod17_ex1/master/img/tutorial/5.PNG)
