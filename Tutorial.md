@@ -10,11 +10,11 @@
  * edit poly modifier
 
 
-#  **1°step: inserimento immagine**
+# **1°step: inserimento immagine**
 Creare un piano avente come **height** e **weith** le dimensioni relative all'immagine, in seguito importare l'immagine desiderata che favorisce la modellazione 
 ![](https://raw.githubusercontent.com/giorgialicari/labmod17_ex1/master/img/tutorial/1.PNG)
 
-**## 2°step: Inizio modellazione** 
+# **2°step: Inizio modellazione**
 Partendo da un cono con dimensioni orientative in base all'immagine guida, estrudere il bordo inferiore
         Estrusione del bordo inferiore e conseguente scalatura per ricreare la base curva e rientrante.
         Creazione piano di chiusura con comando "cap".
