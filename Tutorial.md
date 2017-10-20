@@ -6,6 +6,7 @@
  * X: cerca comando
  * F: vista front
  * extrude
+* comando cap
  * attach
  * edit poly modifier
 
@@ -15,9 +16,7 @@ Creare un piano avente come **height** e **weith** le dimensioni relative all'im
 ![](https://raw.githubusercontent.com/giorgialicari/labmod17_ex1/master/img/tutorial/1.PNG)
 
 # **2°step: Inizio modellazione**
-Partendo da un cono con dimensioni orientative in base all'immagine guida, estrudere il bordo inferiore
-        Estrusione del bordo inferiore e conseguente scalatura per ricreare la base curva e rientrante.
-        Creazione piano di chiusura con comando "cap".
+Partendo da un cono con dimensioni orientative in base all'immagine guida,  **estrudere** il bordo inferiore, in seguito  **scalare** per ricreare la base curva e rientrante. piano di chiusura con comando "cap".
 
 ![](https://raw.githubusercontent.com/giorgialicari/labmod17_ex1/master/img/tutorial/2.PNG)
 
