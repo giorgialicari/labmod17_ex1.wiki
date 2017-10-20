@@ -1,8 +1,18 @@
 # Modellazione di un contenitore per il sapone
-
+## Hotkeys usati
+T: vista top
+F: vista front
+L: vista left
+W: move
+R: scale
+X: cerca comando
+F: vista front
+extrude
+attach
+edit poly modifier
 ## Modellazione corpo inferiore
 
-1°step: inserimento immagine dell'oggetto
+1°step: inserimento immagine dell'oggetto in un piano avente come **height** e **weith** le dimensioni relative all'immagine importata
 ![](https://raw.githubusercontent.com/giorgialicari/labmod17_ex1/master/img/tutorial/1.PNG)
 
 2°step: Inizio modellazione partendo dal cono, figura più facilmente assimilabile al corpo dell'oggetto.
