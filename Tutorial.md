@@ -34,7 +34,7 @@ Partendo dal basso, selezionare un singolo loop (**shift+doppio clic** su un sin
 
 ![](https://raw.githubusercontent.com/giorgialicari/labmod17_ex1/master/img/tutorial/3.PNG)
 
-# 4°step: Modellazione corpo superiore
+# 4°step: Modellazione corpo superiore e beccuccio
 **Creare** un _cilindro_ di base, **Scalare** rispetto a _piano xy_ del bordo superiore per ricreare la prima rientranza. 
     **Estrudere**, poi, rispetto all'_asse y_. (stesso procedimento per due volte).
     **Scalare** del bordo rispetto ai _3 assi x,y,z_ di modo da ricondursi ad un cono tagliato rovesciato.
@@ -43,7 +43,7 @@ Aggiungere loop **(shift+X)** in corrispondenza dei lati di modo da accentuarne 
 
  ![](https://raw.githubusercontent.com/giorgialicari/labmod17_ex1/master/img/tutorial/4.PNG)
 
-## 5° step: Modellazione beccuccio
+
 **Creare** un _cerchio_ accostabile ai due _loop_ presenti sul cono inclinato, creati orientativamente guardando l'altezza effettiva del beccuccio stesso sull'immagine. _Inclinare_ il cerchio tramite il comando **ruota** rispetto al _piano yz_. **Estrudere** il cerchio seguendo l'immagine, quindi **ruotare** rispetto al _piano xy_. **Sezionare** il _cilindro_ formatosi con un piano di taglio (**comandi slice plane e slice**) per ricreare il buco del beccuccio a forma di ellisse._Accostare_ gli oggetti con comando **move** e _unirli_ tramite il comando **attach**.
 
 ![](https://raw.githubusercontent.com/giorgialicari/labmod17_ex1/master/img/tutorial/5.PNG)
